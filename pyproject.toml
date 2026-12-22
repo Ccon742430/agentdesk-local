@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agentdesk-local"
+version = "0.1.0"
+description = "Offline Codex session trees, permission summaries and workspace overlap checks"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {file = "LICENSE"}
+authors = [{name = "AgentDesk Local contributors"}]
+dependencies = []
+
+[project.scripts]
+agentdesk-local = "agentdesk_local.__main__:main"
+
+[tool.setuptools]
+packages = ["agentdesk_local"]
+
+[tool.setuptools.package-data]
+agentdesk_local = ["report.html", "report.css", "report.js"]

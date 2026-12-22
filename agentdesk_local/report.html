@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>AgentDesk Local</title>
+<style>{{css}}</style>
+</head>
+<body>
+<header><div class="wrap bar">
+  <svg viewBox="0 0 32 32" width="32" height="32" aria-hidden="true">
+    <path d="M7 6v20M7 16h10q8 0 8-10M17 16q8 0 8 10" fill="none" stroke="#c9fa88" stroke-width="2.5"/>
+    <g fill="#dbffab"><circle cx="7" cy="6" r="3.5"/><circle cx="7" cy="26" r="3.5"/><circle cx="25" cy="6" r="3.5"/><circle cx="25" cy="26" r="3.5"/></g>
+  </svg>
+  <strong>AgentDesk <span>Local</span></strong>
+  <span id="badge"></span>
+  <button id="language" type="button"></button>
+</div></header>
+<main class="wrap">
+  <div class="intro"><div><div class="eyebrow" id="eyebrow"></div><h1 id="title"></h1></div>
+    <div class="metrics" id="metrics"></div></div>
+  <div id="warnings" role="status"></div>
+  <div class="layout">
+    <section class="panel">
+      <div class="tools"><nav id="filters"></nav><input id="search" type="search"></div>
+      <div id="columns" class="row caption"></div>
+      <div id="list"></div>
+      <div id="count"></div>
+    </section>
+    <aside>
+      <section id="details" class="panel" aria-live="polite"></section>
+      <div id="note"></div>
+    </aside>
+  </div>
+  <footer><span id="privacy"></span><span id="snapshot"></span></footer>
+  <noscript>Enable JavaScript locally to view this report. 请启用 JavaScript 查看离线报告。</noscript>
+</main>
+<script id="data" type="application/json">{{payload}}</script>
+<script>{{js}}</script>
+</body>
+</html>

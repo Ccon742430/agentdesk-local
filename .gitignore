@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+dist/
+build/
+*.sqlite*
+*.json
+*.html
+!agentdesk_local/report.html
+.env*
+.vscode/
+.idea/
+.DS_Store
